@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RefreshGeek: saved sites</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body class="page">
+<header>
+  <img src="icons/icon48.png" alt="" style="width:40px;height:40px">
+  <div><div class="brand">RefreshGeek</div><h1>Saved sites</h1></div>
+</header>
+<div class="sec">
+  <p class="muted">When you open one of these sites, RefreshGeek starts refreshing it with the settings below. To add a site, open it, set the timer and tick <b>Remember for this site</b> in the RefreshGeek menu.</p>
+  <table>
+    <thead><tr><th>Site</th><th>Settings</th><th></th></tr></thead>
+    <tbody id="list"></tbody>
+  </table>
+  <p class="muted" id="empty" hidden>No saved sites yet.</p>
+  <p class="muted">Removing a site also removes RefreshGeek's access to it, unless another feature still needs it.</p>
+</div>
+<script src="sites.js"></script>
+</body>
+</html>
