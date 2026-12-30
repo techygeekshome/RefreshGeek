@@ -9,10 +9,10 @@
 [![Version](https://img.shields.io/github/v/release/techygeekshome/RefreshGeek?label=version&color=4c9bff)](https://github.com/techygeekshome/RefreshGeek/releases)
 [![Platform](https://img.shields.io/badge/browser-Chrome%20%7C%20Edge%20%7C%20Firefox-0078d4)](#%EF%B8%8F-download--install)
 [![License](https://img.shields.io/badge/license-GPL--3.0-3fb950)](LICENSE)
-[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info)
+[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=refreshgeek)
 [![Support on Ko-fi](https://img.shields.io/badge/support-Ko--fi-ff5e5b)](https://ko-fi.com/techygeekshome)
 
-[Download](#%EF%B8%8F-download--install) · [Features](#-what-it-does) · [Privacy](#-privacy) · [Full guide](https://techygeekshome.info/browser-extensions/refreshgeek/) · [License](#-license)
+[Download](#%EF%B8%8F-download--install) · [Features](#-what-it-does) · [Privacy](#-privacy) · [Full guide](https://techygeekshome.info/browser-extensions/refreshgeek/?utm_source=github&utm_medium=referral&utm_campaign=refreshgeek) · [License](#-license)
 
 </div>
 
@@ -26,7 +26,7 @@
 
 Refresh any tab on a timer, with a countdown on the toolbar icon. Watch the whole page, or one part of it, and get a desktop alert when it changes or when the words you are waiting for appear.
 
-The full guide, with every step explained, is on [TechyGeeksHome](https://techygeekshome.info/browser-extensions/refreshgeek/).
+The full guide, with every step explained, is on [TechyGeeksHome](https://techygeekshome.info/browser-extensions/refreshgeek/?utm_source=github&utm_medium=referral&utm_campaign=refreshgeek).
 
 ## 📸 Screenshots
 
@@ -115,13 +115,13 @@ RefreshGeek is free and always will be. If it saved you some time, you can [buy 
 
 ## 🐛 Support & contributing
 
-Found a bug or have a request? [Open an issue](https://github.com/techygeekshome/RefreshGeek/issues) or [get in touch](https://techygeekshome.info/contact/). Pull requests are welcome.
+Found a bug or have a request? [Open an issue](https://github.com/techygeekshome/RefreshGeek/issues) or [get in touch](https://techygeekshome.info/contact/?utm_source=github&utm_medium=referral&utm_campaign=refreshgeek). Pull requests are welcome.
 
 ## 📄 License
 
 GPL-3.0. Free for everyone, including commercial use.
 
-RefreshGeek is an independent tool made by [TechyGeeksHome](https://techygeekshome.info). Please respect each site's terms: do not set very short timers on sites that ask you not to.
+RefreshGeek is an independent tool made by [TechyGeeksHome](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=refreshgeek). Please respect each site's terms: do not set very short timers on sites that ask you not to.
 
 © 2026 TechyGeeksHome.
 
@@ -129,8 +129,8 @@ RefreshGeek is an independent tool made by [TechyGeeksHome](https://techygeeksho
 
 <div align="center">
 
-Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info)
+Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=refreshgeek)
 
-[Website](https://techygeekshome.info) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Instagram](https://www.instagram.com/andrewarmstrongtgh/)
+[Website](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=refreshgeek) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Instagram](https://www.instagram.com/andrewarmstrongtgh/)
 
 </div>
