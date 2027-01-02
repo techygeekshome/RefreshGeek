@@ -6,7 +6,7 @@
 #   RefreshGeek-firefox.zip  Firefox package (Firefox manifest, files at the root)
 set -euo pipefail
 cd "$(dirname "$0")"
-FILES="background.js popup.html popup.css popup.js picker.js sites.html sites.js icons"
+FILES="links.js background.js popup.html popup.css popup.js picker.js sites.html sites.js icons"
 OUT=dist; TMP=$(mktemp -d)
 mkdir -p "$OUT"
 rm -f "$OUT"/RefreshGeek*.zip

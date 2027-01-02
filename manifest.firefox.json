@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "RefreshGeek: Auto Refresh Page",
   "short_name": "RefreshGeek",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Auto refresh any tab on a timer, with a countdown on the icon. Watch a page or one part of it and get an alert when it changes.",
   "permissions": [
     "storage",
