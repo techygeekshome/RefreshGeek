@@ -109,6 +109,8 @@ The code in this repo is the Chromium version. `manifest.firefox.json` is the Fi
 
 RefreshGeek has no account, no analytics and sends nothing anywhere. It only reloads the tabs you ask it to. Page text it compares stays in your browser's memory and is cleared when the browser closes. Your saved sites and settings are stored on your own computer.
 
+Guides and See what's new are links to our website. They are built in, and a page opens only when you click one. The link says which extension it came from, so we can count visits. It says nothing about you, and the extension itself sends nothing to us.
+
 ## ☕ Support
 
 RefreshGeek is free and always will be. If it saved you some time, you can [buy us a coffee on Ko-fi](https://ko-fi.com/techygeekshome). Welcome, but never expected.
